@@ -33,8 +33,8 @@ Out of scope for this list: auth, chat, admin tools, edit/delete projects, searc
 
 - [x] Add a CI workflow that runs on push and pull request: install, typecheck, lint, and production build
 - [x] Make the workflow fail if install, typecheck, lint, or build fails
-- [ ] Confirm the workflow passes on the Hello World commit
-- [ ] Optional: add a deploy job that publishes the static build after CI succeeds on the main branch
+- [x] Confirm the workflow passes on the Hello World commit
+- [x] Optional: add a deploy job that publishes the static build after CI succeeds on the main branch
 - [x] Security: pin action versions; grant the workflow the minimum permissions it needs; do not print env vars in logs
 - [x] Docs: add a CI badge or a one-line “CI runs on every push” note to `README.md`
 
