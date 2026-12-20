@@ -137,7 +137,7 @@ This version does **not** include:
 - Maximum team sizes
 - Participant profiles, skills, or contact details
 - A backend API or shared database
-- Notifications, invitations, or approval flows for joining a team
+- Notifications, invitations, or approval flows for joining a team 
 
 ## Assumptions
 

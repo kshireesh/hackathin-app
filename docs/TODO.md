@@ -12,13 +12,13 @@ Out of scope for this list: auth, chat, admin tools, edit/delete projects, searc
 
 ## 1. Project initialization and Hello World
 
-- [ ] Create a Vite + React + TypeScript app in the repo root
-- [ ] Confirm `npm install` and `npm run dev` start without errors
-- [ ] Replace the default Vite screen with a single page that shows **Hello World** and the app name
-- [ ] Add a `.gitignore` that excludes `node_modules`, `dist`, and local env files
-- [ ] Add a short `README.md` with: what the app is, how to install, how to run locally
-- [ ] Security: do not commit secrets, API keys, or `.env` files; keep dependencies to the Vite/React starter set
-- [ ] Docs: note in `README.md` that v1 has no backend and no login
+- [x] Create a Vite + React + TypeScript app in the repo root
+- [x] Confirm `npm install` and `npm run dev` start without errors
+- [x] Replace the default Vite screen with a single page that shows **Hello World** and the app name
+- [x] Add a `.gitignore` that excludes `node_modules`, `dist`, and local env files
+- [x] Add a short `README.md` with: what the app is, how to install, how to run locally
+- [x] Security: do not commit secrets, API keys, or `.env` files; keep dependencies to the Vite/React starter set
+- [x] Docs: note in `README.md` that v1 has no backend and no login
 
 ## 2. First deploy (after Hello World)
 

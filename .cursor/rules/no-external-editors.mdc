@@ -1,0 +1,8 @@
+---
+description: Do not launch Visual Studio, VS Code, or other GUI editors
+alwaysApply: true
+---
+
+Never launch external editors or GUI applications.
+Do not run `code`, `start`, `Invoke-Item`, `explorer`, or `devenv`.
+Always use `git commit -m "..."`, `git merge --no-edit`, and `GIT_EDITOR=true` for rebases.

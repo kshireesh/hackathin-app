@@ -28,7 +28,7 @@ Core features I’m considering:
 - Sign up to work on one project at a time
 - Switch to a different project or give up the current selection
 - Propose new project ideas for others to join
-- Simple user entry (enter name to get started)
+- Simple user entry (enter name to get started) 
 
 Tech stack: React, TypeScript, Vite (web app)
 
